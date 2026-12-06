@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apply — Growmie University</title>
+  <meta name="description" content="Apply to study or teach at Growmie University." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand" aria-label="Growmie University home">
+      <img src="assets/logo.png" alt="Growmie" /><span>University</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="index.html#programs">Programs</a>
+      <a href="index.html#why">Why Growmie</a>
+      <a href="index.html#faculty">Faculty</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="apply.html" class="btn btn-primary">Apply now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Admissions</span>
+      <h1>Take a <em>seat.</em></h1>
+      <p class="lead" style="margin-top:20px;">Tell us what you want to learn, or what you’d like to teach. We’ll reply by email with next steps.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:32px;">
+    <div class="container form-wrap">
+      <div>
+        <h2 style="font-size:40px;">Questions first?</h2>
+        <ul class="contact-list">
+          <li><small>Email</small><a href="mailto:support@growmieapp.com">support@growmieapp.com</a></li>
+          <li><small>Phone</small><a href="tel:+2348034236507">+234 803 423 6507</a></li>
+          <li><small>Response time</small>We aim to reply within a few working days.</li>
+        </ul>
+      </div>
+
+      <div>
+        <form class="card" id="learn" data-mailto="support@growmieapp.com" data-subject="Growmie University application (learner)">
+          <h3 style="margin-bottom:24px;">Apply to study</h3>
+          <div class="row">
+            <div class="field"><label for="name">Full name</label><input id="name" name="Name" required autocomplete="name" /></div>
+            <div class="field"><label for="email">Email</label><input id="email" name="Email" type="email" required autocomplete="email" /></div>
+          </div>
+          <div class="row">
+            <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="Phone" type="tel" autocomplete="tel" /></div>
+            <div class="field"><label for="country">Country</label><input id="country" name="Country" autocomplete="country-name" /></div>
+          </div>
+          <div class="field">
+            <label for="program">Program</label>
+            <select id="program" name="Program" required>
+              <option value="">Select a program…</option>
+              <option value="ux">UX &amp; Product Design</option>
+              <option value="culinary">Culinary Arts</option>
+              <option value="career">Career Advancement</option>
+              <option value="business">Entrepreneurship</option>
+              <option value="digital">Digital Skills</option>
+            </select>
+          </div>
+          <div class="field"><label for="goal">What do you hope to achieve?</label><textarea id="goal" name="Goal"></textarea></div>
+          <button class="btn btn-accent" type="submit">Submit application</button>
+          <p class="form-note">Submitting opens your email app with your details pre-filled. Just press send.</p>
+          <div class="form-success">Thanks! Your email draft is ready, so press send to finish.</div>
+        </form>
+
+        <form class="card" id="teach" style="margin-top:32px;" data-mailto="support@growmieapp.com" data-subject="Growmie University instructor application">
+          <h3 style="margin-bottom:24px;">Apply to teach</h3>
+          <div class="row">
+            <div class="field"><label for="t-name">Full name</label><input id="t-name" name="Name" required autocomplete="name" /></div>
+            <div class="field"><label for="t-email">Email</label><input id="t-email" name="Email" type="email" required autocomplete="email" /></div>
+          </div>
+          <div class="field"><label for="t-topic">What would you teach?</label><input id="t-topic" name="Topic" required /></div>
+          <div class="field"><label for="t-bio">Tell us about your experience</label><textarea id="t-bio" name="Experience"></textarea></div>
+          <button class="btn btn-primary" type="submit">Submit instructor application</button>
+          <p class="form-note">Instructors keep 70% of every sale, with payouts within 24 hours after class.</p>
+          <div class="form-success">Thanks! Your email draft is ready, so press send to finish.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo.png" alt="Growmie" />
+        <p>Learn. Teach. Earn.<br />The live classroom, as a university.</p>
+      </div>
+      <div>
+        <h5>University</h5>
+        <ul>
+          <li><a href="index.html#programs">Programs</a></li>
+          <li><a href="index.html#faculty">Faculty</a></li>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="apply.html#teach">Teach</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="https://growmie.vercel.app/about.html">About us</a></li>
+          <li><a href="https://growmie.vercel.app/">Growmie app</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:support@growmieapp.com">support@growmieapp.com</a></li>
+          <li><a href="tel:+2348034236507">+234 803 423 6507</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Growmie. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Preselect program from ?program=ux etc.
+  const p = new URLSearchParams(location.search).get("program");
+  if (p) document.getElementById("program").value = p;
+</script>
+</body>
+</html>
