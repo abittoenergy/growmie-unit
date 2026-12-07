@@ -3,31 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Growmie University — Learn live. Teach live.</title>
-  <meta name="description" content="Growmie University is where people who know something sit with people who want to know it. Live classes, real instructors, same room, same hour." />
+  <title>Growmie University | Live Learning Led by Practitioners</title>
+  <meta name="description" content="Growmie University delivers live, instructor-led programmes in design, culinary arts, career development, entrepreneurship and digital skills." />
   <meta property="og:title" content="Growmie University" />
-  <meta property="og:description" content="Live classes taught by real instructors. Learn. Teach. Earn." />
+  <meta property="og:description" content="Live, instructor-led programmes taught by working practitioners." />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+<div class="utility">
+  <div class="container">
+    <div class="group">
+      <a href="mailto:support@growmieapp.com">support@growmieapp.com</a>
+      <a href="tel:+2348034236507">+234 803 423 6507</a>
+    </div>
+    <div class="group">
+      <a href="apply.html#teach">For instructors</a>
+      <a href="https://growmie.vercel.app/">Growmie app</a>
+    </div>
+  </div>
+</div>
+
 <header class="nav">
   <div class="container nav-inner">
     <a href="index.html" class="brand" aria-label="Growmie University home">
-      <img src="assets/logo.png" alt="Growmie" /><span>University</span>
+      <img src="assets/logo.png" alt="Growmie" />
+      <span class="name">University</span>
     </a>
-    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
-    <nav class="nav-links">
-      <a href="#programs">Programs</a>
-      <a href="#why">Why Growmie</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#programmes">Programmes</a>
       <a href="#faculty">Faculty</a>
-      <a href="#how">How it works</a>
+      <a href="#admissions">Admissions</a>
       <a href="#faq">FAQ</a>
-      <a href="apply.html" class="btn btn-primary">Apply now</a>
+      <a href="apply.html" class="btn btn-green">Apply</a>
     </nav>
   </div>
 </header>
@@ -37,173 +51,181 @@
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <span class="eyebrow">Learn. Teach. Earn.</span>
-        <h1>The university that’s <em>live.</em></h1>
-        <p class="lead">People who know something sit with people who want to know it. Same room. Same hour. No recording between you. Growmie University is built around live classes taught by working experts.</p>
+        <span class="eyebrow">Growmie University</span>
+        <h1>Live learning, led by working practitioners.</h1>
+        <hr class="rule" />
+        <p class="lead">Growmie University offers structured programmes delivered in real time by experienced instructors. Every session is live, interactive and accountable, with no recorded lectures between you and your teacher.</p>
         <div class="hero-actions">
-          <a href="apply.html" class="btn btn-accent">Apply to study</a>
-          <a href="apply.html#teach" class="btn btn-ghost">Teach with us</a>
-        </div>
-        <div class="stats">
-          <div class="stat"><strong>1k+</strong><span>In the building</span></div>
-          <div class="stat"><strong>70%</strong><span>Kept by the teacher</span></div>
-          <div class="stat"><strong>24h</strong><span>Until they are paid</span></div>
+          <a href="apply.html" class="btn btn-gold">Apply for admission</a>
+          <a href="#programmes" class="btn btn-outline">Explore programmes</a>
         </div>
       </div>
 
-      <aside class="rooms-card" aria-label="Today's rooms">
-        <h4>Today’s rooms</h4>
-        <div class="room"><time>Now</time><span class="title">Fundamentals of UX Design</span><span class="badge live">Live</span></div>
-        <div class="room"><time>2:30</time><span class="title">Cook Like a Pro</span><span class="badge">Open</span></div>
-        <div class="room"><time>18:00</time><span class="title">Advance your career</span><span class="badge">Open</span></div>
-        <a href="#download" class="btn btn-primary">Open a room</a>
+      <aside class="panel" aria-label="Upcoming live sessions">
+        <h4>Upcoming live sessions</h4>
+        <table>
+          <tbody>
+            <tr><td>Live</td><td>Fundamentals of UX Design</td></tr>
+            <tr><td>14:30</td><td>Cook Like a Pro</td></tr>
+            <tr><td>18:00</td><td>Advance Your Career</td></tr>
+          </tbody>
+        </table>
+        <a href="#admissions" class="btn btn-green">How to enrol</a>
       </aside>
     </div>
   </section>
 
-  <!-- Programs -->
-  <section class="section alt" id="programs">
+  <!-- At a glance -->
+  <section class="glance" aria-label="At a glance">
+    <div class="container glance-grid">
+      <div class="glance-item"><strong>1,000+</strong><span>Active learners and instructors</span></div>
+      <div class="glance-item"><strong>100%</strong><span>Live, instructor-led delivery</span></div>
+      <div class="glance-item"><strong>5</strong><span>Academic programme areas</span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">About the University</span>
+        <h2>An academic model built around real-time instruction.</h2>
+        <hr class="rule" />
+        <p class="lead">People who hold knowledge sit with people who want to acquire it: in the same room, at the same hour. Growmie University brings that principle to structured programmes, supported by scheduling, enrolment and payments in a single platform.</p>
+      </div>
+      <div class="values reveal">
+        <div class="value"><span class="n">01</span><div><h3>Practitioner-led teaching</h3><p>Instructors are working professionals who teach from direct experience.</p></div></div>
+        <div class="value"><span class="n">02</span><div><h3>Live and interactive</h3><p>Questions are answered in the session, with feedback given in the moment.</p></div></div>
+        <div class="value"><span class="n">03</span><div><h3>Flexible access</h3><p>Browse the schedule, enrol and join sessions from your phone.</p></div></div>
+        <div class="value"><span class="n">04</span><div><h3>Fair terms for instructors</h3><p>Instructors set their own fees and retain 70% of every sale.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programmes -->
+  <section class="section paper" id="programmes">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Programs</span>
-        <h2>Pick a path. <em>Show up live.</em></h2>
-        <p class="lead">Every program is a series of live sessions with an instructor who is actually in the room. Ask questions, get feedback in the moment, and build alongside your cohort.</p>
+      <div class="section-head">
+        <span class="eyebrow">Academic programmes</span>
+        <h2>Programmes of study</h2>
+        <hr class="rule" />
+        <p class="lead">Each programme is delivered as a series of live sessions with a dedicated instructor and a cohort of fellow learners.</p>
       </div>
       <div class="grid-3">
         <article class="card reveal">
           <span class="tag">Design</span>
-          <h3>UX &amp; Product Design</h3>
-          <p>From research to prototype. Learn the craft behind products people love to use.</p>
-          <ul>
-            <li><span>Format</span><span>Live cohorts</span></li>
-            <li><span>Level</span><span>Beginner → Intermediate</span></li>
-            <li><span>Outcome</span><span>Portfolio project</span></li>
-          </ul>
-          <a class="link" href="apply.html?program=ux">Apply →</a>
+          <h3>UX and Product Design</h3>
+          <p>Research, interaction design and prototyping, taught through applied projects.</p>
+          <dl>
+            <div><dt>Delivery</dt><dd>Live cohorts</dd></div>
+            <div><dt>Level</dt><dd>Beginner to Intermediate</dd></div>
+            <div><dt>Outcome</dt><dd>Portfolio project</dd></div>
+          </dl>
+          <a class="link" href="apply.html?program=ux">Apply to this programme &rarr;</a>
         </article>
         <article class="card reveal">
-          <span class="tag">Creative</span>
-          <h3>Culinary Arts</h3>
-          <p>Cook along with professional chefs, technique first, in real time, in your own kitchen.</p>
-          <ul>
-            <li><span>Format</span><span>Live cook-alongs</span></li>
-            <li><span>Level</span><span>All levels</span></li>
-            <li><span>Outcome</span><span>Signature menu</span></li>
-          </ul>
-          <a class="link" href="apply.html?program=culinary">Apply →</a>
+          <span class="tag">Culinary Arts</span>
+          <h3>Professional Cookery</h3>
+          <p>Technique-focused instruction delivered by professional chefs in real time.</p>
+          <dl>
+            <div><dt>Delivery</dt><dd>Live demonstrations</dd></div>
+            <div><dt>Level</dt><dd>All levels</dd></div>
+            <div><dt>Outcome</dt><dd>Signature menu</dd></div>
+          </dl>
+          <a class="link" href="apply.html?program=culinary">Apply to this programme &rarr;</a>
         </article>
         <article class="card reveal">
-          <span class="tag">Career</span>
+          <span class="tag">Professional Development</span>
           <h3>Career Advancement</h3>
-          <p>Interviews, communication, leadership, and personal branding, taught by people who hire.</p>
-          <ul>
-            <li><span>Format</span><span>Workshops &amp; coaching</span></li>
-            <li><span>Level</span><span>All levels</span></li>
-            <li><span>Outcome</span><span>Career plan</span></li>
-          </ul>
-          <a class="link" href="apply.html?program=career">Apply →</a>
+          <p>Interview practice, communication, leadership and professional presence.</p>
+          <dl>
+            <div><dt>Delivery</dt><dd>Workshops and coaching</dd></div>
+            <div><dt>Level</dt><dd>All levels</dd></div>
+            <div><dt>Outcome</dt><dd>Personal career plan</dd></div>
+          </dl>
+          <a class="link" href="apply.html?program=career">Apply to this programme &rarr;</a>
         </article>
         <article class="card reveal">
           <span class="tag">Business</span>
           <h3>Entrepreneurship</h3>
-          <p>Validate ideas, price your offer, and make your first sales with founders who’ve done it.</p>
-          <ul>
-            <li><span>Format</span><span>Live cohorts</span></li>
-            <li><span>Level</span><span>Beginner → Advanced</span></li>
-            <li><span>Outcome</span><span>Launch-ready plan</span></li>
-          </ul>
-          <a class="link" href="apply.html?program=business">Apply →</a>
+          <p>Validating ideas, pricing and first sales, taught by experienced founders.</p>
+          <dl>
+            <div><dt>Delivery</dt><dd>Live cohorts</dd></div>
+            <div><dt>Level</dt><dd>Beginner to Advanced</dd></div>
+            <div><dt>Outcome</dt><dd>Launch-ready business plan</dd></div>
+          </dl>
+          <a class="link" href="apply.html?program=business">Apply to this programme &rarr;</a>
         </article>
         <article class="card reveal">
-          <span class="tag">Tech</span>
+          <span class="tag">Technology</span>
           <h3>Digital Skills</h3>
-          <p>Practical, hands-on sessions in the tools modern teams rely on every day.</p>
-          <ul>
-            <li><span>Format</span><span>Live labs</span></li>
-            <li><span>Level</span><span>Beginner → Intermediate</span></li>
-            <li><span>Outcome</span><span>Working projects</span></li>
-          </ul>
-          <a class="link" href="apply.html?program=digital">Apply →</a>
+          <p>Hands-on training in the digital tools used by modern organisations.</p>
+          <dl>
+            <div><dt>Delivery</dt><dd>Live laboratories</dd></div>
+            <div><dt>Level</dt><dd>Beginner to Intermediate</dd></div>
+            <div><dt>Outcome</dt><dd>Applied projects</dd></div>
+          </dl>
+          <a class="link" href="apply.html?program=digital">Apply to this programme &rarr;</a>
         </article>
-        <article class="card reveal" style="background:var(--ink);color:var(--bg);">
-          <span class="tag" style="color:#e8c38a;">Creators</span>
-          <h3>Teach a class</h3>
-          <p style="color:#b9b3a6;">Know something worth sharing? Host live classes, set your price and keep 70% of every sale.</p>
-          <ul style="color:#f3efe6;">
-            <li style="border-color:#36322b"><span>You keep</span><span>70%</span></li>
-            <li style="border-color:#36322b"><span>Payout</span><span>Within 24h</span></li>
-          </ul>
-          <a class="link" style="color:#e8c38a;" href="apply.html#teach">Become an instructor →</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why -->
-  <section class="section" id="why">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Why Growmie</span>
-        <h2>Built for people who <em>show up live.</em></h2>
-        <p class="lead">Scheduling, payments, and the live room sit in the same place, so you can focus on learning or teaching.</p>
-      </div>
-      <div class="features">
-        <div class="feature reveal"><div class="icon">🎙️</div><div><h3>Real instructors, in the room</h3><p>No pre-recorded lectures. Learn from experts who answer you as you ask.</p></div></div>
-        <div class="feature reveal"><div class="icon">📅</div><div><h3>Schedules that fit</h3><p>Browse what’s on, enroll in a tap, and get reminders before every class.</p></div></div>
-        <div class="feature reveal"><div class="icon">💸</div><div><h3>Fair for creators</h3><p>Set your own fees. Teachers keep 70% of every sale, paid out within 24 hours of class.</p></div></div>
-        <div class="feature reveal"><div class="icon">🔁</div><div><h3>Learner or creator, same account</h3><p>Start on either path and switch whenever you’re ready to teach.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Creator -->
-  <section class="section dark" id="creators">
-    <div class="container split">
-      <div class="reveal">
-        <div class="big-num">70%</div>
-        <p class="lead" style="margin-top:12px;">of each sale is yours, paid within 24 hours after class.</p>
-      </div>
-      <div class="reveal">
-        <span class="eyebrow">For instructors</span>
-        <h2>Teach once. <em>Get paid the next day.</em></h2>
-        <ul class="checklist">
-          <li>Set your price and schedule your session</li>
-          <li>Go live and teach a global audience in real time</li>
-          <li>Track transaction history and withdraw from the app</li>
-        </ul>
-        <div class="hero-actions"><a href="apply.html#teach" class="btn btn-accent">Apply to teach</a></div>
       </div>
     </div>
   </section>
 
   <!-- Faculty -->
-  <section class="section" id="faculty">
-    <div class="container">
-      <div class="section-head reveal">
+  <section class="section green" id="faculty">
+    <div class="container terms">
+      <div class="reveal">
         <span class="eyebrow">Faculty</span>
-        <h2>Taught by people who <em>do the work.</em></h2>
+        <h2>Teach at Growmie University</h2>
+        <hr class="rule" />
+        <p class="lead">We welcome experienced professionals who wish to share their expertise with a global audience of learners.</p>
+        <ul class="list">
+          <li>Set your own fees and schedule your sessions</li>
+          <li>Teach live to learners in any location</li>
+          <li>View transactions and withdraw earnings through the app</li>
+        </ul>
+        <a href="apply.html#teach" class="btn btn-gold">Apply to teach</a>
+      </div>
+      <div class="terms-figs reveal">
+        <div><strong>70%</strong><span>Of each sale retained by the instructor</span></div>
+        <div><strong>24h</strong><span>Payout after a session is completed</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our instructors</span>
+        <h2>Taught by practitioners</h2>
+        <hr class="rule" />
       </div>
       <div class="grid-4">
-        <div class="person reveal"><div class="avatar">A</div><h3>Instructor Name</h3><p>UX &amp; Product Design</p></div>
-        <div class="person reveal"><div class="avatar">B</div><h3>Instructor Name</h3><p>Culinary Arts</p></div>
-        <div class="person reveal"><div class="avatar">C</div><h3>Instructor Name</h3><p>Career Coaching</p></div>
+        <div class="person reveal"><div class="avatar">A</div><h3>Instructor Name</h3><p>UX and Product Design</p></div>
+        <div class="person reveal"><div class="avatar">B</div><h3>Instructor Name</h3><p>Professional Cookery</p></div>
+        <div class="person reveal"><div class="avatar">C</div><h3>Instructor Name</h3><p>Career Advancement</p></div>
         <div class="person reveal"><div class="avatar">D</div><h3>Instructor Name</h3><p>Entrepreneurship</p></div>
       </div>
     </div>
   </section>
 
-  <!-- How -->
-  <section class="section alt" id="how">
+  <!-- Admissions -->
+  <section class="section paper" id="admissions">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">How it works</span>
-        <h2>From download to <em>live class.</em></h2>
+      <div class="section-head center">
+        <span class="eyebrow">Admissions</span>
+        <h2>How to enrol</h2>
+        <hr class="rule" />
+        <p class="lead" style="margin-inline:auto;">From application to your first live session in four steps.</p>
       </div>
-      <div class="steps">
-        <div class="step reveal"><div class="n">01</div><h3>Download Growmie</h3><p>Get the app and create a learner or creator account.</p></div>
-        <div class="step reveal"><div class="n">02</div><h3>Find a class</h3><p>Browse what’s available and enroll in what you need.</p></div>
-        <div class="step reveal"><div class="n">03</div><h3>Publish or join</h3><p>Creators schedule sessions. Learners tap Join when it’s live.</p></div>
-        <div class="step reveal"><div class="n">04</div><h3>Go live</h3><p>Teach and learn in the same room. Get paid when it’s done.</p></div>
+      <div class="steps reveal">
+        <div class="step"><div class="n">01</div><h3>Apply</h3><p>Submit an application stating your chosen programme and objectives.</p></div>
+        <div class="step"><div class="n">02</div><h3>Create your account</h3><p>Download the Growmie app and register as a learner or instructor.</p></div>
+        <div class="step"><div class="n">03</div><h3>Enrol in sessions</h3><p>Select sessions from the schedule and complete your payment.</p></div>
+        <div class="step"><div class="n">04</div><h3>Attend live</h3><p>Join each session at its scheduled time and learn directly from your instructor.</p></div>
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="apply.html" class="btn btn-green">Start your application</a>
       </div>
     </div>
   </section>
@@ -211,31 +233,32 @@
   <!-- FAQ -->
   <section class="section" id="faq">
     <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2>Good questions.</h2>
+      <div class="section-head center">
+        <span class="eyebrow">Frequently asked questions</span>
+        <h2>Information for applicants</h2>
+        <hr class="rule" />
       </div>
-      <div class="faq reveal">
-        <details><summary>Do I need the app to attend?</summary><p>Yes. Classes run live inside the Growmie app, available on Android and iPhone. Set up takes a few minutes.</p></details>
-        <details><summary>Are classes recorded?</summary><p>Growmie is built around the live room: same room, same hour, no recording between you and the instructor.</p></details>
-        <details><summary>How do instructors get paid?</summary><p>Instructors keep 70% of every sale, set their own fees, and receive payouts within 24 hours after a class is completed.</p></details>
-        <details><summary>Can I be both a learner and an instructor?</summary><p>Absolutely. Start on either path and switch later when you’re ready to teach.</p></details>
-        <details><summary>How do I apply?</summary><p>Use the <a href="apply.html" style="color:var(--orange-dark);text-decoration:underline;">application form</a> and our team will get back to you by email.</p></details>
+      <div class="faq">
+        <details><summary>Do I need the Growmie app to attend?</summary><p>Yes. Sessions are delivered live through the Growmie app, which is available on Android and iPhone. Setting up an account takes a few minutes.</p></details>
+        <details><summary>Are sessions recorded?</summary><p>Instruction is delivered live, in real time. The programme is designed around direct interaction between instructor and learner.</p></details>
+        <details><summary>How are instructors paid?</summary><p>Instructors set their own fees and retain 70% of every sale. Payouts are made within 24 hours after a session is completed.</p></details>
+        <details><summary>Can I be both a learner and an instructor?</summary><p>Yes. You may begin on either path and add the other when you are ready.</p></details>
+        <details><summary>How do I apply?</summary><p>Complete the <a href="apply.html">application form</a>. Our admissions team will respond by email with the next steps.</p></details>
       </div>
     </div>
   </section>
 
   <!-- CTA -->
-  <section class="section dark cta" id="download">
+  <section class="section green cta" id="download">
     <div class="container">
-      <span class="eyebrow">Download</span>
-      <h2>Join the <em>live classroom.</em></h2>
-      <p class="lead">Available on Android and iPhone. Set up takes a few minutes.</p>
-      <div class="store-btns">
-        <a href="#" class="btn btn-accent"> Download on iPhone</a>
-        <a href="#" class="btn btn-ghost">Get it on Android</a>
+      <span class="eyebrow">Get started</span>
+      <h2>Join Growmie University</h2>
+      <hr class="rule" />
+      <p class="lead">Available on Android and iPhone. Apply for admission, then download the app to take your place in the live classroom.</p>
+      <div class="hero-actions">
+        <a href="apply.html" class="btn btn-gold">Apply for admission</a>
+        <a href="https://growmie.vercel.app/" class="btn btn-outline">Learn about the app</a>
       </div>
-      <div class="hero-actions"><a href="apply.html" class="btn btn-ghost">Or apply to the University →</a></div>
     </div>
   </section>
 </main>
@@ -245,22 +268,23 @@
     <div class="footer-grid">
       <div>
         <img src="assets/logo.png" alt="Growmie" />
-        <p>Learn. Teach. Earn.<br />The live classroom, as a university.</p>
+        <p>Live, instructor-led programmes delivered by working practitioners.</p>
       </div>
       <div>
         <h5>University</h5>
         <ul>
-          <li><a href="#programs">Programs</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programmes">Programmes</a></li>
           <li><a href="#faculty">Faculty</a></li>
-          <li><a href="apply.html">Apply</a></li>
-          <li><a href="apply.html#teach">Teach</a></li>
+          <li><a href="#admissions">Admissions</a></li>
         </ul>
       </div>
       <div>
-        <h5>Company</h5>
+        <h5>Apply</h5>
         <ul>
-          <li><a href="https://growmie.vercel.app/about.html">About us</a></li>
-          <li><a href="https://growmie.vercel.app/">Growmie app</a></li>
+          <li><a href="apply.html">Apply to study</a></li>
+          <li><a href="apply.html#teach">Apply to teach</a></li>
+          <li><a href="https://growmie.vercel.app/about.html">About Growmie</a></li>
         </ul>
       </div>
       <div>
@@ -272,7 +296,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> Growmie. All rights reserved.</span>
+      <span>&copy; <span data-year>2026</span> Growmie University. All rights reserved.</span>
     </div>
   </div>
 </footer>
